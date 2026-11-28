@@ -1,98 +1,98 @@
-<!-- Header Banner (100% Reliable SVG Header) -->
+<!-- Header Banner (Exact working capsule-render syntax in Vice City Neon Colors) -->
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=800&size=34&duration=4000&pause=1500&color=00F0FF&center=true&vCenter=true&width=760&height=65&lines=DRISHTI+%7C+CYBER+DOSSIER;VICE+CITY+SECURITY+OPERATIONS" alt="Drishti Cyber Dossier" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff4d8d,100:ff9e2c&height=200&section=header&text=Drishti%20%7C%20Cyber%20Dossier&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="header"/>
 </p>
 
-<h3 align="center">🌴 PLAYER 01: BCA Student | Cloud & Security | Threat Hunter & AI Builder 🌴</h3>
+<h3 align="center">🌴 PLAYER 01: BCA Student | Cloud & Security | Chronically Online Threat Hunter 🌴</h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF4D8D&center=true&vCenter=true&width=640&lines=Building+Cybersecurity+Foundations;Defending+Cloud+%26+OT+Infrastructure;TCS+iON+Hackathon+Winner+%7C+Google+Certified;Open+for+Cybersecurity+Internships" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=ff4d8d&center=true&vCenter=true&width=680&lines=Gaslighting+Malware+Into+Leaving+The+Network;Turning+OT+Alerts+Into+Plain+English+(No+Cap);TCS+iON+Hackathon+Winner+%7C+Google+Certified;Manifesting+A+Cybersecurity+Internship+RN" alt="Typing SVG" />
 </p>
 
 <!-- GTA 6 Wanted Level & Status HUD -->
 <p align="center">
-<img src="https://img.shields.io/badge/WANTED_LEVEL-%E2%98%85%E2%98%85%E2%98%85%E2%98%85%E2%98%85_CYBER_DEFENDER-ff9e2c?style=for-the-badge&labelColor=120428" alt="Wanted Level" />
-<img src="https://img.shields.io/badge/INTERNSHIP_STATUS-READY_FOR_DEPLOYMENT-00f0ff?style=for-the-badge&logo=target&logoColor=120428&labelColor=120428" alt="Internship Status" />
-<img src="https://img.shields.io/badge/TRACK-CLOUD_%26_SECURITY-ff4d8d?style=for-the-badge&logo=shield&logoColor=ffffff&labelColor=120428" alt="Track" />
-<img src="https://img.shields.io/badge/REGION-INDIA_%E2%80%A2_REMOTE_READY-ff9e2c?style=for-the-badge&logo=globe&logoColor=120428&labelColor=120428" alt="Region" />
+<img src="https://img.shields.io/badge/WANTED_LEVEL-%E2%98%85%E2%98%85%E2%98%85%E2%98%85%E2%98%85_MENACE_TO_HACKERS-ff9e2c?style=for-the-badge&labelColor=120428" alt="Wanted Level" />
+<img src="https://img.shields.io/badge/INTERNSHIP_STATUS-HIRE_ME_BEFORE_GTA_6_DROPS-00f0ff?style=for-the-badge&logo=target&logoColor=120428&labelColor=120428" alt="Internship Status" />
+<img src="https://img.shields.io/badge/MAIN_QUEST-CLOUD_%26_SECURITY-ff4d8d?style=for-the-badge&logo=shield&logoColor=ffffff&labelColor=120428" alt="Track" />
+<img src="https://img.shields.io/badge/SERVER-INDIA_%E2%80%A2_LOW_PING_REMOTE-ff9e2c?style=for-the-badge&logo=globe&logoColor=120428&labelColor=120428" alt="Region" />
 </p>
 
 ---
 
-## 🌴 Player Bio // Executive Summary
+## 🌴 Player Lore // TL;DR For Busy Recruiters
 
-> *"In a digital city full of noise, every packet leaves a trail."*
+> *"In a digital city full of noise, every sus packet leaves receipts."*
 
-I am a **BCA student specialising in Cloud & Security**, focused on **Security Operations (SOC), Threat Detection, Incident Response, Cloud Defence, and AI-assisted Security Automation**. Rather than sticking purely to theory, I build practical security tools and document hands-on lab investigations—from translating industrial OT alerts with AI to hunting down simulated attackers across Linux and SIEM environments.
+Hey! I’m **Drishti**, a **BCA student specialising in Cloud & Security** who spends way too much time reading SIEM logs, breaking things ethically in Linux, and building AI tools so security analysts don’t lose their sanity. Instead of just memorizing textbook definitions, I actually ship builds and document real lab investigations.
 
-- 🎯 **Seeking:** Cybersecurity Internships (SOC Analyst / Cloud Security / Threat Intelligence / AppSec)
-- ⚡ **Track Record:** **1 of 5 winners** (and the **only female winner**) at my first-ever national hackathon, backed by industry training from **Google** and **Microsoft**.
+- 🎯 **Current Side Quest:** Looking for **Cybersecurity Internships** (SOC Analyst / Cloud Security / Threat Intelligence / AppSec) where I can catch real threats and touch grass occasionally.
+- ⚡ **Flex (Respectfully):** Walked into my **first-ever national hackathon** and walked out as **1 of 5 winners overall** (and the **only female winner**), backed by certifications from **Google** and **Microsoft**.
 
 ---
 
-## 🏆 Featured Mission: OT Alert Coach (Hackathon Winner)
+## 🏆 Main Storyline Complete: OT Alert Coach (Hackathon Winner)
 
-### 🌴 MISSION COMPLETE: *Smart Factory Cyber Shield* — TCS iON AI Beginners Hackathon
-- **Milestone:** Earned a **Certificate of Merit** at my **first-ever hackathon**, selected among **5 winners overall** and as the **only female winner**.
-- **The Problem & Build:** Engineered **OT Alert Coach** solo using **Google AI Studio** to translate cryptic industrial Operational Technology (OT) security alerts into plain-English risk summaries and step-by-step containment guidance.
-- **Impact:** Accelerates alert triage and incident response speed for factory-floor security defenders.
-- **Project & Certificate Artifacts:** 📂 [`Certifications/TCS-iON-AI-Hackathon`](https://github.com/DrishtiCyberEd/Certifications/tree/main/TCS-iON-AI-Hackathon)
+### 🌴 MISSION PASSED (+Respect): *Smart Factory Cyber Shield* — TCS iON AI Beginners Hackathon
+- **The W:** Earned a **Certificate of Merit** at my **first-ever hackathon**, selected among **5 winners overall** and as the **only female winner**.
+- **The Plot:** Industrial Operational Technology (OT) alerts look like keyboard smashes and slow down factory incident response.
+- **The Build:** Coded **OT Alert Coach** solo using **Google AI Studio** to translate cryptic OT security alerts into plain-English risk summaries and step-by-step containment moves.
+- **The Receipts:** 📂 [`Certifications/TCS-iON-AI-Hackathon`](https://github.com/DrishtiCyberEd/Certifications/tree/main/TCS-iON-AI-Hackathon)
 
 <details>
-<summary>📂 <b>Inspect Classified Case File: How OT Alert Coach Works</b> (Click to Expand)</summary>
+<summary>📂 <b>Open Classified Case File: How OT Alert Coach Works</b> (Click to Spy)</summary>
 <br/>
 
-- **Input:** Raw, noisy industrial control system (ICS/OT) sensor & network anomaly logs.
-- **AI Triage Engine:** Parses protocol anomalies, maps potential operational impact on factory machinery, and assigns severity priority.
-- **Actionable Output:** Generates plain-English root-cause explanations and immediate containment playbooks for junior SOC analysts.
+- **Input:** Raw, chaotic industrial control system (ICS/OT) sensor & network anomaly logs.
+- **AI Triage Engine:** Decodes protocol anomalies, maps what could actually break on the factory floor, and assigns severity priority.
+- **Actionable Output:** Spits out zero-jargon root-cause explanations and immediate containment playbooks for SOC analysts under pressure.
 
 </details>
 
 ---
 
-## 🕹️ Active Lab Logs & Field Operations
+## 🕹️ Side Quests & TryHackMe Field Ops
 
-- **TryHackMe Learning Log:** [`cybersecurity-learning-log`](https://github.com/DrishtiCyberEd/cybersecurity-learning-log) — Complete walkthroughs, CLI outputs, screenshots, and lab recordings:
-  - 🔴 **[Offensive Security Intro](https://github.com/DrishtiCyberEd/cybersecurity-learning-log/tree/main/TryHackMe/Offensive-Security-Intro)** — Linux CLI navigation and web directory brute-forcing with **DIRB** to uncover hidden banking/admin endpoints
-  - 🔵 **[Defensive Security Intro](https://github.com/DrishtiCyberEd/cybersecurity-learning-log/tree/main/TryHackMe/Defensive-Security-Intro)** — Security hub alert investigation (`32.122.195.63`, `/admin`), IP blocking, rate limiting, and probing protection
-  - 🧭 **[Careers in Cyber](https://github.com/DrishtiCyberEd/cybersecurity-learning-log/tree/main/TryHackMe/Careers%20in%20Cyber)** — Red vs. Blue team workflows, industry impact, emerging domains, and Red Teamer role-fit profiling
-  - 🔍 **[Inside a Computer System](https://github.com/DrishtiCyberEd/cybersecurity-learning-log/tree/main/TryHackMe/Inside-a-Computer-System)** — Hardware architecture/slots, POST/boot flow, and **Case CB-0047** cold-boot digital forensics (`THM{c01d_b00t_c0mpl3t3}`)
-  - 📡 **[Mystery Chest (Within Range)](https://github.com/DrishtiCyberEd/cybersecurity-learning-log/tree/main/TryHackMe/Mystery-Chest)** — Passive proximity signal interception (5/5), targeted phishing header analysis, and Red vs. Blue exercises
+- **TryHackMe Learning Log:** [`cybersecurity-learning-log`](https://github.com/DrishtiCyberEd/cybersecurity-learning-log) — Full walkthroughs, terminal screenshots, and video receipts:
+  - 🔴 **[Offensive Security Intro](https://github.com/DrishtiCyberEd/cybersecurity-learning-log/tree/main/TryHackMe/Offensive-Security-Intro)** — Speedran Linux CLI and unleashed **DIRB** to expose hidden `/bank-transfer` & admin pages on `FakeBank`
+  - 🔵 **[Defensive Security Intro](https://github.com/DrishtiCyberEd/cybersecurity-learning-log/tree/main/TryHackMe/Defensive-Security-Intro)** — Caught IP `32.122.195.63` snooping around `/admin` in the SIEM dashboard and hit them with the ban hammer + rate limits
+  - 🧭 **[Careers in Cyber](https://github.com/DrishtiCyberEd/cybersecurity-learning-log/tree/main/TryHackMe/Careers%20in%20Cyber)** — Explored Red vs. Blue team lore, SOC workflows, and unlocked the **Red Teamer** archetype
+  - 🔍 **[Inside a Computer System](https://github.com/DrishtiCyberEd/cybersecurity-learning-log/tree/main/TryHackMe/Inside-a-Computer-System)** — Solved **Case CB-0047** cold-boot hardware forensics, dodged decoy parts, and snagged flag `THM{c01d_b00t_c0mpl3t3}`
+  - 📡 **[Mystery Chest (Within Range)](https://github.com/DrishtiCyberEd/cybersecurity-learning-log/tree/main/TryHackMe/Mystery-Chest)** — Intercepted 5/5 wireless proximity signals, exposed spoofed phishing emails (`no-reply@account-alerts.co`), and ran Red vs. Blue drills
 - **Verified Credentials Vault:** 📂 [`Certifications`](https://github.com/DrishtiCyberEd/Certifications)
 
 <details>
-<summary>💻 <b>Inspect Field Telemetry & Recovered Artifacts</b> (Click to Expand)</summary>
+<summary>💻 <b>Inspect Field Telemetry & Recovered Loot</b> (Click to Expand)</summary>
 <br/>
 
-| Operation | Tooling / Technique | Key Finding / Artifact |
+| Operation | Gear Used | What Went Down |
 | :--- | :--- | :--- |
-| **FakeBank Recon** | `dirb` + Linux Terminal | Discovered hidden `/bank-transfer` & administrative portal |
-| **SOC Alert Triage** | SIEM Dashboard Investigation | Isolated malicious IP `32.122.195.63` probing `/admin` & applied rate-limiting |
-| **Case CB-0047** | Cold-Boot Hardware Forensics | Rebuilt 7-part workstation, bypassed decoys, extracted `THM{c01d_b00t_c0mpl3t3}` |
-| **Within Range** | Signal & Header Forensics | Intercepted 5/5 device broadcasts & flagged spoofed `no-reply@account-alerts.co` |
+| **FakeBank Recon** | `dirb` + Linux Terminal | Found unguarded `/bank-transfer` & admin portal |
+| **SOC Alert Triage** | SIEM Dashboard | Caught `32.122.195.63` red-handed on `/admin` & locked down the perimeter |
+| **Case CB-0047** | Cold-Boot Forensics | Built a 7-part workstation from scratch & extracted `THM{c01d_b00t_c0mpl3t3}` |
+| **Within Range** | Signal & Header Forensics | Sniffed 5/5 device broadcasts & caught `no-reply@account-alerts.co` lacking |
 
 </details>
 
 ---
 
-## 📜 Credentials & Clearances
+## 📜 Unlocked Achievements & Clearances
 
-- 🏆 **TCS iON AI Beginners Hackathon — Certificate of Merit** (*Smart Factory Cyber Shield — OT Alert Coach*) — *First-ever hackathon; 1 of 5 winners overall & only female winner*
-- 🔐 **Google Cybersecurity Professional Certificate** — *Completed all 9 courses*
+- 🏆 **TCS iON AI Beginners Hackathon — Certificate of Merit** (*Smart Factory Cyber Shield — OT Alert Coach*) — *First hackathon; 1 of 5 winners & only female winner*
+- 🔐 **Google Cybersecurity Professional Certificate** — *9/9 courses cleared (zero skips)*
 - 🛡️ **Microsoft Student SOC Program Foundations Training** — *Completed*
 - 🎓 **Amity Online — Advanced Excel Certificate** — *Completed*
 - 🎓 **Amity Online — Professional and Life Skills Certificate** — *Completed*
-- ☁️ **Google Cloud Security Engineer** — *Currently learning*
+- ☁️ **Google Cloud Security Engineer** — *Currently grinding*
 
 ---
 
-## 🔐 Core Skill Tree // Security Domains
+## 🔐 Skill Tree // Security Domains
 
 - Cybersecurity Fundamentals & Risk Management
-- Network Security & Traffic Analysis
+- Network Security & Packet Sniffing
 - Linux & System Hardening
-- Defensive Security & Threat Detection
+- Defensive Security & Threat Hunting
 - Incident Response & Triage
 - Security Monitoring & SIEM
 - Cloud Security (Google Cloud)
@@ -109,7 +109,7 @@ I am a **BCA student specialising in Cloud & Security**, focused on **Security O
 
 ---
 
-## 📘 Academic Progression // BCA Semester 1
+## 📘 Academic XP // BCA Semester 1
 
 <p align="center">
 <table>
@@ -277,7 +277,7 @@ I am a **BCA student specialising in Cloud & Security**, focused on **Security O
 <p>🏆 <strong>20/20 Module Badges Completed</strong></p>
 <p>✅ <strong>All 4 Badge-Based Subjects Completed</strong></p>
 <p>⚖️ <strong>Introduction to Cyber Laws</strong> — Marks-Based Subject</p>
-<p>🎓 <strong>End Term Exam</strong> — Remaining</p>
+<p>🎓 <strong>End Term Exam</strong> — Final Boss Remaining</p>
 
 </td>
 </tr>
@@ -298,14 +298,13 @@ I am a **BCA student specialising in Cloud & Security**, focused on **Security O
 
 ## 🎯 Next Objectives
 
-- Secure a **Cybersecurity Internship** (SOC, Cloud Security, or Security Operations)
-- Complete the **Google Cloud Security Engineer** learning path
-- Build practical **Python security automation & log-triage tools** to showcase real-world problem solving
-- Continue strengthening foundations in programming, mathematics, and hands-on TryHackMe labs
+- Land a **Cybersecurity Internship** (SOC, Cloud Security, or Security Operations) before GTA 6 drops
+- Finish the **Google Cloud Security Engineer** learning track
+- Build **Python security automation & log-triage scripts** that actually solve real SOC headaches
+- Keep leveling up in programming, math, and TryHackMe rooms
 
----
+<!-- Footer Banner -->
 
 <p align="center">
-  <img src="https://img.shields.io/badge/VICE_CITY_CYBER_GRID-ONLINE-00f0ff?style=for-the-badge&labelColor=120428" alt="Grid Online" />
-  <img src="https://img.shields.io/badge/BUILT_BY-DRISHTI-ff4d8d?style=for-the-badge&labelColor=120428" alt="Built By Drishti" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff9e2c,100:ff4d8d&height=120&section=footer" alt="footer"/>
 </p>
