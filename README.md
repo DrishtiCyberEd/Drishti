@@ -1,7 +1,7 @@
 <!-- Header Banner -->
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:120428,35:7b1fa2,70:ff4d8d,100:ff9e2c&height=220&section=header&text=DRISHTI%20%7C%20CYBER%20DOSSIER&fontSize=40&fontColor=00f0ff&animation=fadeIn&fontAlignY=38&desc=VICE%20CITY%20EDITION%20%E2%80%A2%20BCA%20CLOUD%20%26%20SECURITY&descAlignY=62&descSize=16" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:120428,100:ff4d8d&height=210&section=header&text=DRISHTI%20CYBER%20DOSSIER&fontSize=38&fontColor=00f0ff&animation=fadeIn&fontAlignY=38&desc=VICE%20CITY%20EDITION%20-%20CLOUD%20%26%20SECURITY&descAlignY=62&descSize=16" alt="header"/>
 </p>
 
 <h3 align="center">🌴 PLAYER 01: BCA Student | Cloud & Security | Threat Hunter & AI Builder 🌴</h3>
