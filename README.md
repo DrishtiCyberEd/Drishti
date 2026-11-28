@@ -1,16 +1,18 @@
-<!-- Header Banner -->
+<!-- Header Banner (100% Reliable SVG Header) -->
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:120428,100:ff4d8d&height=210&section=header&text=DRISHTI%20CYBER%20DOSSIER&fontSize=38&fontColor=00f0ff&animation=fadeIn&fontAlignY=38&desc=VICE%20CITY%20EDITION%20-%20CLOUD%20%26%20SECURITY&descAlignY=62&descSize=16" alt="header"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=800&size=34&duration=4000&pause=1500&color=00F0FF&center=true&vCenter=true&width=760&height=65&lines=DRISHTI+%7C+CYBER+DOSSIER;VICE+CITY+SECURITY+OPERATIONS" alt="Drishti Cyber Dossier" />
 </p>
 
 <h3 align="center">🌴 PLAYER 01: BCA Student | Cloud & Security | Threat Hunter & AI Builder 🌴</h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1000&color=ff4d8d&center=true&vCenter=true&width=640&lines=Building+Cybersecurity+Foundations;Defending+Cloud+%26+OT+Infrastructure;TCS+iON+Hackathon+Winner+%7C+Google+Certified;Open+for+Cybersecurity+Internships" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF4D8D&center=true&vCenter=true&width=640&lines=Building+Cybersecurity+Foundations;Defending+Cloud+%26+OT+Infrastructure;TCS+iON+Hackathon+Winner+%7C+Google+Certified;Open+for+Cybersecurity+Internships" alt="Typing SVG" />
 </p>
 
+<!-- GTA 6 Wanted Level & Status HUD -->
 <p align="center">
+<img src="https://img.shields.io/badge/WANTED_LEVEL-%E2%98%85%E2%98%85%E2%98%85%E2%98%85%E2%98%85_CYBER_DEFENDER-ff9e2c?style=for-the-badge&labelColor=120428" alt="Wanted Level" />
 <img src="https://img.shields.io/badge/INTERNSHIP_STATUS-READY_FOR_DEPLOYMENT-00f0ff?style=for-the-badge&logo=target&logoColor=120428&labelColor=120428" alt="Internship Status" />
 <img src="https://img.shields.io/badge/TRACK-CLOUD_%26_SECURITY-ff4d8d?style=for-the-badge&logo=shield&logoColor=ffffff&labelColor=120428" alt="Track" />
 <img src="https://img.shields.io/badge/REGION-INDIA_%E2%80%A2_REMOTE_READY-ff9e2c?style=for-the-badge&logo=globe&logoColor=120428&labelColor=120428" alt="Region" />
@@ -37,6 +39,16 @@ I am a **BCA student specialising in Cloud & Security**, focused on **Security O
 - **Impact:** Accelerates alert triage and incident response speed for factory-floor security defenders.
 - **Project & Certificate Artifacts:** 📂 [`Certifications/TCS-iON-AI-Hackathon`](https://github.com/DrishtiCyberEd/Certifications/tree/main/TCS-iON-AI-Hackathon)
 
+<details>
+<summary>📂 <b>Inspect Classified Case File: How OT Alert Coach Works</b> (Click to Expand)</summary>
+<br/>
+
+- **Input:** Raw, noisy industrial control system (ICS/OT) sensor & network anomaly logs.
+- **AI Triage Engine:** Parses protocol anomalies, maps potential operational impact on factory machinery, and assigns severity priority.
+- **Actionable Output:** Generates plain-English root-cause explanations and immediate containment playbooks for junior SOC analysts.
+
+</details>
+
 ---
 
 ## 🕹️ Active Lab Logs & Field Operations
@@ -48,6 +60,19 @@ I am a **BCA student specialising in Cloud & Security**, focused on **Security O
   - 🔍 **[Inside a Computer System](https://github.com/DrishtiCyberEd/cybersecurity-learning-log/tree/main/TryHackMe/Inside-a-Computer-System)** — Hardware architecture/slots, POST/boot flow, and **Case CB-0047** cold-boot digital forensics (`THM{c01d_b00t_c0mpl3t3}`)
   - 📡 **[Mystery Chest (Within Range)](https://github.com/DrishtiCyberEd/cybersecurity-learning-log/tree/main/TryHackMe/Mystery-Chest)** — Passive proximity signal interception (5/5), targeted phishing header analysis, and Red vs. Blue exercises
 - **Verified Credentials Vault:** 📂 [`Certifications`](https://github.com/DrishtiCyberEd/Certifications)
+
+<details>
+<summary>💻 <b>Inspect Field Telemetry & Recovered Artifacts</b> (Click to Expand)</summary>
+<br/>
+
+| Operation | Tooling / Technique | Key Finding / Artifact |
+| :--- | :--- | :--- |
+| **FakeBank Recon** | `dirb` + Linux Terminal | Discovered hidden `/bank-transfer` & administrative portal |
+| **SOC Alert Triage** | SIEM Dashboard Investigation | Isolated malicious IP `32.122.195.63` probing `/admin` & applied rate-limiting |
+| **Case CB-0047** | Cold-Boot Hardware Forensics | Rebuilt 7-part workstation, bypassed decoys, extracted `THM{c01d_b00t_c0mpl3t3}` |
+| **Within Range** | Signal & Header Forensics | Intercepted 5/5 device broadcasts & flagged spoofed `no-reply@account-alerts.co` |
+
+</details>
 
 ---
 
@@ -278,8 +303,9 @@ I am a **BCA student specialising in Cloud & Security**, focused on **Security O
 - Build practical **Python security automation & log-triage tools** to showcase real-world problem solving
 - Continue strengthening foundations in programming, mathematics, and hands-on TryHackMe labs
 
-<!-- Footer Banner -->
+---
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff9e2c,35:ff4d8d,70:7b1fa2,100:120428&height=120&section=footer" alt="footer"/>
+  <img src="https://img.shields.io/badge/VICE_CITY_CYBER_GRID-ONLINE-00f0ff?style=for-the-badge&labelColor=120428" alt="Grid Online" />
+  <img src="https://img.shields.io/badge/BUILT_BY-DRISHTI-ff4d8d?style=for-the-badge&labelColor=120428" alt="Built By Drishti" />
 </p>
