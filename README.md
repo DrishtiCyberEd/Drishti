@@ -10,7 +10,65 @@
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=7873f5&center=true&vCenter=true&width=500&lines=Building+Cybersecurity+Foundations;Exploring+Cloud+%26+Security;Future+Intern+%26+Security+Engineer" alt="Typing SVG" />
 </p>
 
-📘 Semester 1 Academic Progress
+---
+
+## 🏆 Hackathon & Project Highlight
+
+### **OT Alert Coach** — *TCS iON AI Beginners Hackathon (Certificate of Merit)*
+- **Milestone:** Earned a **Certificate of Merit** at my **first-ever hackathon**, selected among **5 winners overall** and as the **only female winner**.
+- **Challenge:** *Smart Factory Cyber Shield* (Individual project built with **Google AI Studio**).
+- **What It Does:** Helps translate industrial Operational Technology (OT) security alerts into clear, actionable guidance to speed up alert understanding and response.
+- **Project & Certificate Artifacts:** [`Certifications/TCS-iON-AI-Hackathon`](https://github.com/DrishtiCyberEd/Certifications/tree/main/TCS-iON-AI-Hackathon)
+
+---
+
+## 🧪 Hands-On Labs & Repositories
+
+- **TryHackMe Learning Log:** [`cybersecurity-learning-log`](https://github.com/DrishtiCyberEd/cybersecurity-learning-log) — Full room walkthroughs, notes, screenshots, and lab recordings:
+  - **Offensive Security Intro** — Linux CLI navigation and directory enumeration with **DIRB** to uncover hidden banking/admin pages
+  - **Defensive Security Intro** — Security hub alert investigation (`32.122.195.63`, `/admin`), IP blocking, rate limiting, and probing protection
+  - **Careers in Cyber** — Cybersecurity roles, industry impact, emerging domains, and role-fit profiling
+  - **Inside a Computer System** — Hardware components/slots, POST/boot flow, and **Case CB-0047** cold-boot digital forensics
+  - **Mystery Chest (Within Range)** — Passive proximity signal observation, targeted phishing analysis, and Red vs. Blue exercises
+- **Certifications & Credentials:** [`Certifications`](https://github.com/DrishtiCyberEd/Certifications)
+
+---
+
+## 📜 Certifications & Training
+
+- 🏆 **TCS iON AI Beginners Hackathon — Certificate of Merit** (*Smart Factory Cyber Shield — OT Alert Coach*) — *First-ever hackathon; 1 of 5 winners overall & only female winner*
+- 🔐 **Google Cybersecurity Professional Certificate** — *Completed all 9 courses*
+- 🛡️ **Microsoft Student SOC Program Foundations Training** — *Completed*
+- 🎓 **Amity Online — Advanced Excel Certificate** — *Completed*
+- 🎓 **Amity Online — Professional and Life Skills Certificate** — *Completed*
+- ☁️ **Google Cloud Security Engineer** — *Currently learning*
+
+---
+
+## 🔐 Cybersecurity Learning Areas
+
+- Cybersecurity Fundamentals
+- Network Security
+- Linux & System Security
+- Defensive Security
+- Threat Detection
+- Incident Response
+- Security Monitoring & SIEM
+- Cloud Security
+- Python for Security Automation
+- AI in Cybersecurity
+
+---
+
+## 🛠️ Technical Toolkit
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,c,java,bash,postgresql,linux,ubuntu,kali,windows,git,github,vscode,pycharm,docker,wireshark" />
+</p>
+
+---
+
+## 📘 Semester 1 Academic Progress
 
 <p align="center">
 <table>
@@ -186,45 +244,7 @@
 </table>
 </p>
 
-📜 Certifications & Training
-
-🎓 Amity Online — Advanced Excel Certificate — Completed
-
-🎓 Amity Online — Professional and Life Skills Certificate — Completed
-
-🔐 Google Cybersecurity Professional Certificate — Completed all 9 courses
-
-🛡️ Microsoft Student SOC Program Foundations Training — Completed
-
-☁️ Google Cloud Security Engineer — Currently learning
-
-🔐 Cybersecurity Learning Areas
-
-Cybersecurity Fundamentals
-
-Network Security
-
-Linux & System Security
-
-Defensive Security
-
-Threat Detection
-
-Incident Response
-
-Security Monitoring & SIEM
-
-Cloud Security
-
-Python for Security Automation
-
-AI in Cybersecurity
-
-🛠️ Technical Toolkit
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,c,java,bash,postgresql,linux,ubuntu,kali,windows,git,github,vscode,pycharm,docker,wireshark" />
-</p>
+---
 
 ## 📊 GitHub Stats
 
@@ -233,15 +253,14 @@ AI in Cybersecurity
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=DrishtiCyberEd&theme=tokyonight&hide_border=true" height="170" />
 </p>
 
-🌱 Current Goals
+---
 
-Strengthen fundamentals in programming and mathematics
+## 🌱 Current Goals
 
-Gain hands-on practice with cybersecurity tools and labs
-
-Build small but impactful projects to showcase learning progress
-
-Prepare for internship opportunities in cybersecurity
+- Strengthen fundamentals in programming and mathematics
+- Gain hands-on practice with cybersecurity tools and labs
+- Build small but impactful projects to showcase learning progress
+- Prepare for internship opportunities in cybersecurity
 
 <!-- Footer Banner -->
 
